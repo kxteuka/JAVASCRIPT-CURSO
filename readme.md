@@ -16,7 +16,6 @@
   <p align="center">
     Aprende las bases del desarrollo web con JavaScript y jQuery mediante un enfoque práctico y accesible para principiantes.
     <br />
-    <a href="https://github.com/kxteuka/JAVASCRIPT-CURSO"><strong>Explorar el proyecto »</strong></a>
   </p>
 </div>
 
