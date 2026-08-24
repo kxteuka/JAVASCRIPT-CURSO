@@ -74,15 +74,6 @@ Asegúrate de tener el proyecto descomprimido y accesible antes de comenzar la p
 
 ---
 
-## Hecho con
-
-- [![JavaScript][Javascript.com]][Javascript-url]
-- [![jQuery][JQuery.com]][JQuery-url]
-
-<p align="right">(<a href="#readme-top">Volver arriba</a>)</p>
-
----
-
 <!-- MARKDOWN LINKS & IMAGES -->
 
 [stars-shield]: https://img.shields.io/github/stars/kxteuka/JAVASCRIPT-CURSO.svg?style=for-the-badge
