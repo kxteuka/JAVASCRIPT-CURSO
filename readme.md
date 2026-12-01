@@ -3,7 +3,6 @@
 
 <!-- SHIELDS -->
 [![Stargazers][stars-shield]][stars-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
 
 <!-- LOGO -->
 <div align="center">
